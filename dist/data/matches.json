@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:10:54.750Z",
+  "generatedAt": "2026-11-30T17:00:46.410Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -27,10 +27,10 @@
     {
       "league": "Serie B",
       "bottomTeam": "Catanzaro",
-      "bottomRank": 17,
+      "bottomRank": 18,
       "tableSize": 20,
       "opponent": "Avellino",
-      "opponentRank": 3,
+      "opponentRank": 5,
       "kickoff": "2026-11-30T19:30:00.000Z",
       "venue": "home",
       "form": [
@@ -40,15 +40,15 @@
         "D",
         "D"
       ],
-      "vulnerability": 62
+      "vulnerability": 64
     },
     {
       "league": "LaLiga 2",
       "bottomTeam": "Celta B",
-      "bottomRank": 18,
+      "bottomRank": 19,
       "tableSize": 22,
       "opponent": "Oviedo",
-      "opponentRank": 11,
+      "opponentRank": 12,
       "kickoff": "2026-11-30T19:30:00.000Z",
       "venue": "away",
       "form": [
@@ -58,7 +58,7 @@
         "D",
         "L"
       ],
-      "vulnerability": 80
+      "vulnerability": 82
     },
     {
       "league": "Liga",
@@ -66,7 +66,7 @@
       "bottomRank": 18,
       "tableSize": 20,
       "opponent": "Espanol",
-      "opponentRank": 11,
+      "opponentRank": 12,
       "kickoff": "2026-11-30T20:00:00.000Z",
       "venue": "away",
       "form": [
@@ -76,7 +76,7 @@
         "L",
         "D"
       ],
-      "vulnerability": 80
+      "vulnerability": 79
     },
     {
       "league": "Liga Portugal",
@@ -95,6 +95,42 @@
         "W"
       ],
       "vulnerability": 66
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Sunderland",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Liverpool",
+      "opponentRank": 4,
+      "kickoff": "2026-12-02T19:30:00Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Chelsea",
+      "opponentRank": 11,
+      "kickoff": "2026-12-02T19:30:00Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 96
     }
   ]
 }
