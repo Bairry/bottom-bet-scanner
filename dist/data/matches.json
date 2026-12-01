@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:00:46.410Z",
+  "generatedAt": "2026-12-01T07:45:48.640Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,78 +24,6 @@
   ],
   "errors": [],
   "matches": [
-    {
-      "league": "Serie B",
-      "bottomTeam": "Catanzaro",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Avellino",
-      "opponentRank": 5,
-      "kickoff": "2026-11-30T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "W",
-        "W",
-        "L",
-        "D",
-        "D"
-      ],
-      "vulnerability": 64
-    },
-    {
-      "league": "LaLiga 2",
-      "bottomTeam": "Celta B",
-      "bottomRank": 19,
-      "tableSize": 22,
-      "opponent": "Oviedo",
-      "opponentRank": 12,
-      "kickoff": "2026-11-30T19:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "D",
-        "L"
-      ],
-      "vulnerability": 82
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Getafe",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Espanol",
-      "opponentRank": 12,
-      "kickoff": "2026-11-30T20:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "D"
-      ],
-      "vulnerability": 79
-    },
-    {
-      "league": "Liga Portugal",
-      "bottomTeam": "Casa Pia",
-      "bottomRank": 16,
-      "tableSize": 18,
-      "opponent": "Sp Braga",
-      "opponentRank": 8,
-      "kickoff": "2026-11-30T20:15:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "W",
-        "L",
-        "W"
-      ],
-      "vulnerability": 66
-    },
     {
       "league": "Premier League",
       "bottomTeam": "Sunderland",
