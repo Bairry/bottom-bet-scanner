@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:45:48.640Z",
+  "generatedAt": "2026-12-02T09:05:17.534Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -59,6 +59,150 @@
         "L"
       ],
       "vulnerability": 96
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Chelsea",
+      "opponentRank": 11,
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 96
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Sunderland",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Liverpool",
+      "opponentRank": 4,
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Dundee",
+      "bottomRank": 8,
+      "tableSize": 12,
+      "opponent": "Celtic",
+      "opponentRank": 2,
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 69
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Motherwell",
+      "bottomRank": 9,
+      "tableSize": 12,
+      "opponent": "Falkirk",
+      "opponentRank": 4,
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "L",
+        "D",
+        "W",
+        "D"
+      ],
+      "vulnerability": 62
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Kilmarnock",
+      "bottomRank": 12,
+      "tableSize": 12,
+      "opponent": "Hibernian",
+      "opponentRank": 10,
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 76
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "St Mirren",
+      "bottomRank": 11,
+      "tableSize": 12,
+      "opponent": "St Johnstone",
+      "opponentRank": 5,
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 89
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Man United",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Newcastle",
+      "opponentRank": 12,
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 90
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 17,
+      "tableSize": 20,
+      "opponent": "Tottenham",
+      "opponentRank": 8,
+      "kickoff": "2026-12-03T20:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "D",
+        "W"
+      ],
+      "vulnerability": 70
     }
   ]
 }
