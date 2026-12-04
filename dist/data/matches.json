@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:32:44.442Z",
+  "generatedAt": "2026-12-04T09:11:54.371Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -26,24 +26,6 @@
   "matches": [
     {
       "league": "Premier League",
-      "bottomTeam": "Fulham",
-      "bottomRank": 17,
-      "tableSize": 20,
-      "opponent": "Tottenham",
-      "opponentRank": 11,
-      "kickoff": "2026-12-03T20:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "D",
-        "D",
-        "D",
-        "W"
-      ],
-      "vulnerability": 69
-    },
-    {
-      "league": "Premier League",
       "bottomTeam": "Crystal Palace",
       "bottomRank": 20,
       "tableSize": 20,
@@ -59,6 +41,24 @@
         "L"
       ],
       "vulnerability": 96
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 17,
+      "tableSize": 20,
+      "opponent": "Everton",
+      "opponentRank": 13,
+      "kickoff": "2026-12-06T14:00:00Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "D",
+        "W"
+      ],
+      "vulnerability": 68
     }
   ]
 }
