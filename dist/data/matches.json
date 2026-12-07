@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:25:15.848Z",
+  "generatedAt": "2026-12-07T17:08:16.588Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,24 +24,6 @@
   ],
   "errors": [],
   "matches": [
-    {
-      "league": "LaLiga 2",
-      "bottomTeam": "Cadiz",
-      "bottomRank": 19,
-      "tableSize": 22,
-      "opponent": "Burgos",
-      "opponentRank": 6,
-      "kickoff": "2026-12-07T15:15:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "W",
-        "D",
-        "L",
-        "L"
-      ],
-      "vulnerability": 80
-    },
     {
       "league": "Super League grecque",
       "bottomTeam": "Atromitos",
@@ -131,6 +113,24 @@
         "D"
       ],
       "vulnerability": 95
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Brentford",
+      "opponentRank": 6,
+      "kickoff": "2026-12-12T15:00:00Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "D",
+        "D"
+      ],
+      "vulnerability": 67
     }
   ]
 }
