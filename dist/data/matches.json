@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:08:16.588Z",
+  "generatedAt": "2026-12-08T05:42:19.203Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,96 +25,6 @@
   "errors": [],
   "matches": [
     {
-      "league": "Super League grecque",
-      "bottomTeam": "Atromitos",
-      "bottomRank": 12,
-      "tableSize": 14,
-      "opponent": "Panetolikos",
-      "opponentRank": 10,
-      "kickoff": "2026-12-07T17:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "D",
-        "D",
-        "W",
-        "L"
-      ],
-      "vulnerability": 72
-    },
-    {
-      "league": "Serie A",
-      "bottomTeam": "Venezia",
-      "bottomRank": 20,
-      "tableSize": 20,
-      "opponent": "Sassuolo",
-      "opponentRank": 18,
-      "kickoff": "2026-12-07T17:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "vulnerability": 76
-    },
-    {
-      "league": "Serie A",
-      "bottomTeam": "Fiorentina",
-      "bottomRank": 16,
-      "tableSize": 20,
-      "opponent": "Cagliari",
-      "opponentRank": 12,
-      "kickoff": "2026-12-07T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "D",
-        "W",
-        "D"
-      ],
-      "vulnerability": 64
-    },
-    {
-      "league": "Premiership écossaise",
-      "bottomTeam": "Hibernian",
-      "bottomRank": 9,
-      "tableSize": 12,
-      "opponent": "Rangers",
-      "opponentRank": 1,
-      "kickoff": "2026-12-07T20:00:00.000Z",
-      "venue": "home",
-      "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ],
-      "vulnerability": 58
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Malaga",
-      "bottomRank": 20,
-      "tableSize": 20,
-      "opponent": "Sevilla",
-      "opponentRank": 5,
-      "kickoff": "2026-12-07T20:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "D"
-      ],
-      "vulnerability": 95
-    },
-    {
       "league": "Premier League",
       "bottomTeam": "Fulham",
       "bottomRank": 16,
@@ -125,8 +35,8 @@
       "venue": "home",
       "form": [
         "D",
-        "L",
         "D",
+        "L",
         "D",
         "D"
       ],
