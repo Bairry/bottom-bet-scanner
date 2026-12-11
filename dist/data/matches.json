@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:28:41.434Z",
+  "generatedAt": "2026-12-11T04:27:47.728Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -41,6 +41,42 @@
         "D"
       ],
       "vulnerability": 67
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Sunderland",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Nott'm Forest",
+      "opponentRank": 15,
+      "kickoff": "2026-12-13T14:00:00Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "vulnerability": 64
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Man United",
+      "opponentRank": 19,
+      "kickoff": "2026-12-13T19:00:00Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 83
     }
   ]
 }
