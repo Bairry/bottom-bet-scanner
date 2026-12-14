@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:31:03.971Z",
+  "generatedAt": "2026-12-14T22:49:20.129Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,94 +25,22 @@
   "errors": [],
   "matches": [
     {
-      "league": "Süper Lig",
-      "bottomTeam": "Gaziantep",
-      "bottomRank": 17,
-      "tableSize": 18,
-      "opponent": "Besiktas",
-      "opponentRank": 3,
-      "kickoff": "2026-12-14T17:00:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 91
-    },
-    {
-      "league": "LaLiga 2",
-      "bottomTeam": "Andorra",
-      "bottomRank": 18,
-      "tableSize": 22,
-      "opponent": "Eldense",
-      "opponentRank": 15,
-      "kickoff": "2026-12-14T19:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 71
-    },
-    {
-      "league": "Ligue 2",
-      "bottomTeam": "Sochaux",
-      "bottomRank": 16,
-      "tableSize": 18,
-      "opponent": "Montpellier",
-      "opponentRank": 3,
-      "kickoff": "2026-12-14T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 84
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Celta",
-      "bottomRank": 16,
-      "tableSize": 20,
-      "opponent": "Espanol",
-      "opponentRank": 14,
-      "kickoff": "2026-12-14T20:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "D",
-        "L"
-      ],
-      "vulnerability": 82
-    },
-    {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
       "bottomRank": 20,
       "tableSize": 20,
       "opponent": "Sunderland",
-      "opponentRank": 18,
+      "opponentRank": 17,
       "kickoff": "2026-12-16T19:30:00Z",
       "venue": "home",
       "form": [
+        "W",
         "D",
-        "L",
         "L",
         "L",
         "L"
       ],
-      "vulnerability": 84
+      "vulnerability": 76
     }
   ]
 }
