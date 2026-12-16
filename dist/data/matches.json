@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:49:20.129Z",
+  "generatedAt": "2026-12-16T01:18:25.492Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,6 +24,24 @@
   ],
   "errors": [],
   "matches": [
+    {
+      "league": "Super League grecque",
+      "bottomTeam": "Atromitos",
+      "bottomRank": 13,
+      "tableSize": 14,
+      "opponent": "AEK",
+      "opponentRank": 3,
+      "kickoff": "2026-12-16T17:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "D"
+      ],
+      "vulnerability": 81
+    },
     {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
