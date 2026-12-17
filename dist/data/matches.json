@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:03:12.764Z",
+  "generatedAt": "2026-12-17T11:44:33.326Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,112 +25,22 @@
   "errors": [],
   "matches": [
     {
-      "league": "Super League grecque",
-      "bottomTeam": "Atromitos",
-      "bottomRank": 13,
-      "tableSize": 14,
-      "opponent": "AEK",
-      "opponentRank": 3,
-      "kickoff": "2026-12-16T17:00:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "D",
-        "D"
-      ],
-      "vulnerability": 81
-    },
-    {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
       "bottomRank": 20,
       "tableSize": 20,
       "opponent": "Sunderland",
       "opponentRank": 17,
-      "kickoff": "2026-12-16T19:30:00Z",
-      "venue": "home",
-      "form": [
-        "W",
-        "D",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 76
-    },
-    {
-      "league": "Eredivisie",
-      "bottomTeam": "Willem II",
-      "bottomRank": 18,
-      "tableSize": 18,
-      "opponent": "Telstar",
-      "opponentRank": 16,
-      "kickoff": "2026-12-18T19:00:00Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "W",
-        "D",
-        "L",
-        "D"
-      ],
-      "vulnerability": 74
-    },
-    {
-      "league": "Belgique",
-      "bottomTeam": "Antwerp",
-      "bottomRank": 15,
-      "tableSize": 18,
-      "opponent": "Oud-Heverlee Leuven",
-      "opponentRank": 11,
-      "kickoff": "2026-12-18T19:45:00Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "D",
-        "D",
-        "L"
-      ],
-      "vulnerability": 70
-    },
-    {
-      "league": "Serie A",
-      "bottomTeam": "Parma",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Sassuolo",
-      "opponentRank": 17,
-      "kickoff": "2026-12-19T14:00:00Z",
+      "kickoff": "2026-12-20T14:00:00Z",
       "venue": "away",
       "form": [
         "W",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 81
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Getafe",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Levante",
-      "opponentRank": 17,
-      "kickoff": "2026-12-20T17:30:00Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
         "D",
         "L",
+        "L",
         "L"
       ],
-      "vulnerability": 79
+      "vulnerability": 82
     }
   ]
 }
