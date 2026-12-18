@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:25:11.817Z",
+  "generatedAt": "2026-12-18T21:12:27.730Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,6 +25,906 @@
   "errors": [],
   "matches": [
     {
+      "league": "Süper Lig",
+      "bottomTeam": "Eyupspor",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "Konyaspor",
+      "opponentRank": 14,
+      "kickoff": "2026-12-19T10:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 91
+    },
+    {
+      "league": "2. Bundesliga",
+      "bottomTeam": "Karlsruhe",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "Dresden",
+      "opponentRank": 8,
+      "kickoff": "2026-12-19T12:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 87
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Bristol City",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Cardiff",
+      "opponentRank": 16,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Preston",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Swansea",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "W"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Watford",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Bolton",
+      "opponentRank": 11,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 79
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Barnsley",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Huddersfield",
+      "opponentRank": 1,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Northampton",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Exeter",
+      "opponentRank": 9,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "vulnerability": 74
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Boston Utd",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Yeovil",
+      "opponentRank": 6,
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 89
+    },
+    {
+      "league": "Serie A",
+      "bottomTeam": "Parma",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Sassuolo",
+      "opponentRank": 17,
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "Serie B",
+      "bottomTeam": "Padova",
+      "bottomRank": 17,
+      "tableSize": 20,
+      "opponent": "Cesena",
+      "opponentRank": 12,
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 79
+    },
+    {
+      "league": "Serie B",
+      "bottomTeam": "Vicenza",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Sudtirol",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "Bundesliga",
+      "bottomTeam": "Paderborn",
+      "bottomRank": 15,
+      "tableSize": 18,
+      "opponent": "Augsburg",
+      "opponentRank": 9,
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "D"
+      ],
+      "vulnerability": 77
+    },
+    {
+      "league": "Bundesliga",
+      "bottomTeam": "Hamburg",
+      "bottomRank": 14,
+      "tableSize": 18,
+      "opponent": "Elversberg",
+      "opponentRank": 8,
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "W"
+      ],
+      "vulnerability": 67
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Leeds",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "vulnerability": 76
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Burnley",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Stoke",
+      "opponentRank": 3,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "W",
+        "L"
+      ],
+      "vulnerability": 75
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Derby",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Lincoln",
+      "opponentRank": 19,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 59
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "AFC Wimbledon",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Oxford",
+      "opponentRank": 2,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "vulnerability": 66
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Blackpool",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Burton",
+      "opponentRank": 17,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 79
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Bromley",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Bradford",
+      "opponentRank": 5,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "L",
+        "D",
+        "W"
+      ],
+      "vulnerability": 69
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Peterboro",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Wigan",
+      "opponentRank": 16,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Rotherham",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Port Vale",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "L"
+      ],
+      "vulnerability": 86
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Bristol Rvs",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Rochdale",
+      "opponentRank": 17,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 75
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Swindon",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Tranmere",
+      "opponentRank": 4,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 89
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Crawley Town",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "York",
+      "opponentRank": 8,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "D"
+      ],
+      "vulnerability": 76
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Kilmarnock",
+      "bottomRank": 10,
+      "tableSize": 12,
+      "opponent": "Dundee United",
+      "opponentRank": 5,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 65
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Hibernian",
+      "bottomRank": 11,
+      "tableSize": 12,
+      "opponent": "St Johnstone",
+      "opponentRank": 6,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 71
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Motherwell",
+      "bottomRank": 12,
+      "tableSize": 12,
+      "opponent": "Dundee",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "L"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "St Mirren",
+      "bottomRank": 8,
+      "tableSize": 12,
+      "opponent": "Falkirk",
+      "opponentRank": 4,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "vulnerability": 60
+    },
+    {
+      "league": "Belgique",
+      "bottomTeam": "Mechelen",
+      "bottomRank": 16,
+      "tableSize": 18,
+      "opponent": "Beveren",
+      "opponentRank": 10,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 83
+    },
+    {
+      "league": "Super League grecque",
+      "bottomTeam": "Volos NFC",
+      "bottomRank": 14,
+      "tableSize": 14,
+      "opponent": "Levadeiakos",
+      "opponentRank": 12,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 84
+    },
+    {
+      "league": "LaLiga 2",
+      "bottomTeam": "Ceuta",
+      "bottomRank": 22,
+      "tableSize": 22,
+      "opponent": "Eibar",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T15:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 84
+    },
+    {
+      "league": "Süper Lig",
+      "bottomTeam": "Alanyaspor",
+      "bottomRank": 15,
+      "tableSize": 18,
+      "opponent": "Galatasaray",
+      "opponentRank": 1,
+      "kickoff": "2026-12-19T16:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 88
+    },
+    {
+      "league": "Serie B",
+      "bottomTeam": "Empoli",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Sampdoria",
+      "opponentRank": 11,
+      "kickoff": "2026-12-19T16:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Scunthorpe",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Forest Green",
+      "opponentRank": 16,
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Gateshead",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Worthing",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "LaLiga 2",
+      "bottomTeam": "Sociedad B",
+      "bottomRank": 20,
+      "tableSize": 22,
+      "opponent": "Cordoba",
+      "opponentRank": 8,
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 75
+    },
+    {
+      "league": "Super League grecque",
+      "bottomTeam": "Asteras Tripolis",
+      "bottomRank": 11,
+      "tableSize": 14,
+      "opponent": "PAOK",
+      "opponentRank": 4,
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "D"
+      ],
+      "vulnerability": 70
+    },
+    {
+      "league": "Eredivisie",
+      "bottomTeam": "Sparta Rotterdam",
+      "bottomRank": 15,
+      "tableSize": 18,
+      "opponent": "For Sittard",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T17:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Super League grecque",
+      "bottomTeam": "Atromitos",
+      "bottomRank": 13,
+      "tableSize": 14,
+      "opponent": "Kifisia",
+      "opponentRank": 7,
+      "kickoff": "2026-12-19T18:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 89
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Tamworth",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Hartlepool",
+      "opponentRank": 18,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 71
+    },
+    {
+      "league": "Belgique",
+      "bottomTeam": "RAAL La Louviere",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Lommel SK",
+      "opponentRank": 9,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "Liga Portugal",
+      "bottomTeam": "Casa Pia",
+      "bottomRank": 16,
+      "tableSize": 18,
+      "opponent": "Arouca",
+      "opponentRank": 5,
+      "kickoff": "2026-12-19T20:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "Eredivisie",
+      "bottomTeam": "Den Haag",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Nijmegen",
+      "opponentRank": 9,
+      "kickoff": "2026-12-20T11:15:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "Serie A",
+      "bottomTeam": "Fiorentina",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Bologna",
+      "opponentRank": 8,
+      "kickoff": "2026-12-20T11:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 70
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Solihull",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Halifax",
+      "opponentRank": 10,
+      "kickoff": "2026-12-20T12:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 65
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Aberdeen",
+      "bottomRank": 9,
+      "tableSize": 12,
+      "opponent": "Celtic",
+      "opponentRank": 2,
+      "kickoff": "2026-12-20T12:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 69
+    },
+    {
+      "league": "2. Bundesliga",
+      "bottomTeam": "Greuther Furth",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Darmstadt",
+      "opponentRank": 14,
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 88
+    },
+    {
+      "league": "Liga",
+      "bottomTeam": "Malaga",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Vallecano",
+      "opponentRank": 14,
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 95
+    },
+    {
+      "league": "LaLiga 2",
+      "bottomTeam": "Albacete",
+      "bottomRank": 18,
+      "tableSize": 22,
+      "opponent": "Mallorca",
+      "opponentRank": 5,
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "vulnerability": 60
+    },
+    {
+      "league": "Süper Lig",
+      "bottomTeam": "Gaziantep",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Samsunspor",
+      "opponentRank": 16,
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 91
+    },
+    {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
       "bottomRank": 20,
@@ -41,6 +941,366 @@
         "L"
       ],
       "vulnerability": 82
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Ipswich",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Brighton",
+      "opponentRank": 3,
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 91
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Sunderland",
+      "opponentRank": 17,
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 82
+    },
+    {
+      "league": "Serie A",
+      "bottomTeam": "Venezia",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Monza",
+      "opponentRank": 14,
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "W",
+        "D",
+        "L",
+        "W"
+      ],
+      "vulnerability": 63
+    },
+    {
+      "league": "Serie B",
+      "bottomTeam": "Catanzaro",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Arezzo",
+      "opponentRank": 15,
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "vulnerability": 51
+    },
+    {
+      "league": "Belgique",
+      "bottomTeam": "Kortrijk",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "St Truiden",
+      "opponentRank": 13,
+      "kickoff": "2026-12-20T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 87
+    },
+    {
+      "league": "Liga",
+      "bottomTeam": "Celta",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Ath Madrid",
+      "opponentRank": 3,
+      "kickoff": "2026-12-20T15:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 76
+    },
+    {
+      "league": "Super League grecque",
+      "bottomTeam": "Iraklis",
+      "bottomRank": 10,
+      "tableSize": 14,
+      "opponent": "Panathinaikos",
+      "opponentRank": 1,
+      "kickoff": "2026-12-20T15:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "vulnerability": 78
+    },
+    {
+      "league": "Serie B",
+      "bottomTeam": "Virtus Entella",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Palermo",
+      "opponentRank": 1,
+      "kickoff": "2026-12-20T16:15:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "vulnerability": 83
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Man United",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Arsenal",
+      "opponentRank": 1,
+      "kickoff": "2026-12-20T16:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 90
+    },
+    {
+      "league": "Bundesliga",
+      "bottomTeam": "Union Berlin",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Hoffenheim",
+      "opponentRank": 13,
+      "kickoff": "2026-12-20T16:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 86
+    },
+    {
+      "league": "Serie A",
+      "bottomTeam": "Udinese",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Genoa",
+      "opponentRank": 12,
+      "kickoff": "2026-12-20T17:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "L"
+      ],
+      "vulnerability": 84
+    },
+    {
+      "league": "Liga",
+      "bottomTeam": "Elche",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Alaves",
+      "opponentRank": 9,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 87
+    },
+    {
+      "league": "Liga",
+      "bottomTeam": "Getafe",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Levante",
+      "opponentRank": 17,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 79
+    },
+    {
+      "league": "LaLiga 2",
+      "bottomTeam": "Cadiz",
+      "bottomRank": 21,
+      "tableSize": 22,
+      "opponent": "Andorra",
+      "opponentRank": 16,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "D"
+      ],
+      "vulnerability": 77
+    },
+    {
+      "league": "Liga Portugal",
+      "bottomTeam": "Maritimo",
+      "bottomRank": 17,
+      "tableSize": 18,
+      "opponent": "Estrela",
+      "opponentRank": 14,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 92
+    },
+    {
+      "league": "Belgique",
+      "bottomTeam": "Westerlo",
+      "bottomRank": 14,
+      "tableSize": 18,
+      "opponent": "Gent",
+      "opponentRank": 3,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 83
+    },
+    {
+      "league": "Bundesliga",
+      "bottomTeam": "M'gladbach",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "Schalke 04",
+      "opponentRank": 16,
+      "kickoff": "2026-12-20T18:30:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 86
+    },
+    {
+      "league": "Eredivisie",
+      "bottomTeam": "Zwolle",
+      "bottomRank": 14,
+      "tableSize": 18,
+      "opponent": "PSV Eindhoven",
+      "opponentRank": 1,
+      "kickoff": "2026-12-20T19:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "vulnerability": 69
+    },
+    {
+      "league": "Liga Portugal",
+      "bottomTeam": "Rio Ave",
+      "bottomRank": 15,
+      "tableSize": 18,
+      "opponent": "Benfica",
+      "opponentRank": 2,
+      "kickoff": "2026-12-21T18:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "D",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 70
+    },
+    {
+      "league": "LaLiga 2",
+      "bottomTeam": "Celta B",
+      "bottomRank": 19,
+      "tableSize": 22,
+      "opponent": "Eldense",
+      "opponentRank": 15,
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 71
     }
   ]
 }
