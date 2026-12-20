@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:18:33.551Z",
+  "generatedAt": "2026-12-20T01:03:46.045Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,60 +24,6 @@
   ],
   "errors": [],
   "matches": [
-    {
-      "league": "National League",
-      "bottomTeam": "Tamworth",
-      "bottomRank": 21,
-      "tableSize": 24,
-      "opponent": "Hartlepool",
-      "opponentRank": 18,
-      "kickoff": "2026-12-19T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
-      "vulnerability": 71
-    },
-    {
-      "league": "Belgique",
-      "bottomTeam": "RAAL La Louviere",
-      "bottomRank": 17,
-      "tableSize": 18,
-      "opponent": "Lommel SK",
-      "opponentRank": 9,
-      "kickoff": "2026-12-19T19:45:00.000Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 82
-    },
-    {
-      "league": "Liga Portugal",
-      "bottomTeam": "Casa Pia",
-      "bottomRank": 16,
-      "tableSize": 18,
-      "opponent": "Arouca",
-      "opponentRank": 5,
-      "kickoff": "2026-12-19T20:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
-      "vulnerability": 81
-    },
     {
       "league": "Eredivisie",
       "bottomTeam": "Den Haag",
@@ -599,6 +545,24 @@
         "L"
       ],
       "vulnerability": 71
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Brighton",
+      "opponentRank": 3,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "vulnerability": 72
     }
   ]
 }
