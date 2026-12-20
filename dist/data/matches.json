@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:12:16.464Z",
+  "generatedAt": "2026-12-20T20:36:08.031Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,240 +24,6 @@
   ],
   "errors": [],
   "matches": [
-    {
-      "league": "Liga",
-      "bottomTeam": "Celta",
-      "bottomRank": 16,
-      "tableSize": 20,
-      "opponent": "Ath Madrid",
-      "opponentRank": 3,
-      "kickoff": "2026-12-20T15:15:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "D"
-      ],
-      "vulnerability": 76
-    },
-    {
-      "league": "Super League grecque",
-      "bottomTeam": "Iraklis",
-      "bottomRank": 10,
-      "tableSize": 14,
-      "opponent": "Panathinaikos",
-      "opponentRank": 1,
-      "kickoff": "2026-12-20T15:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "vulnerability": 78
-    },
-    {
-      "league": "Serie B",
-      "bottomTeam": "Virtus Entella",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Palermo",
-      "opponentRank": 1,
-      "kickoff": "2026-12-20T16:15:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "W"
-      ],
-      "vulnerability": 83
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Man United",
-      "bottomRank": 19,
-      "tableSize": 20,
-      "opponent": "Arsenal",
-      "opponentRank": 1,
-      "kickoff": "2026-12-20T16:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 90
-    },
-    {
-      "league": "Bundesliga",
-      "bottomTeam": "Union Berlin",
-      "bottomRank": 17,
-      "tableSize": 18,
-      "opponent": "Hoffenheim",
-      "opponentRank": 13,
-      "kickoff": "2026-12-20T16:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 86
-    },
-    {
-      "league": "Serie A",
-      "bottomTeam": "Udinese",
-      "bottomRank": 20,
-      "tableSize": 20,
-      "opponent": "Genoa",
-      "opponentRank": 12,
-      "kickoff": "2026-12-20T17:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "W",
-        "D",
-        "L"
-      ],
-      "vulnerability": 84
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Elche",
-      "bottomRank": 19,
-      "tableSize": 20,
-      "opponent": "Alaves",
-      "opponentRank": 9,
-      "kickoff": "2026-12-20T17:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "D",
-        "L"
-      ],
-      "vulnerability": 87
-    },
-    {
-      "league": "Liga",
-      "bottomTeam": "Getafe",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Levante",
-      "opponentRank": 17,
-      "kickoff": "2026-12-20T17:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
-      "vulnerability": 79
-    },
-    {
-      "league": "LaLiga 2",
-      "bottomTeam": "Cadiz",
-      "bottomRank": 21,
-      "tableSize": 22,
-      "opponent": "Andorra",
-      "opponentRank": 16,
-      "kickoff": "2026-12-20T17:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "W",
-        "D"
-      ],
-      "vulnerability": 77
-    },
-    {
-      "league": "Liga Portugal",
-      "bottomTeam": "Maritimo",
-      "bottomRank": 17,
-      "tableSize": 18,
-      "opponent": "Estrela",
-      "opponentRank": 14,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 92
-    },
-    {
-      "league": "Belgique",
-      "bottomTeam": "Westerlo",
-      "bottomRank": 14,
-      "tableSize": 18,
-      "opponent": "Gent",
-      "opponentRank": 3,
-      "kickoff": "2026-12-20T18:15:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "vulnerability": 83
-    },
-    {
-      "league": "Bundesliga",
-      "bottomTeam": "M'gladbach",
-      "bottomRank": 18,
-      "tableSize": 18,
-      "opponent": "Schalke 04",
-      "opponentRank": 16,
-      "kickoff": "2026-12-20T18:30:00.000Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
-      "vulnerability": 86
-    },
-    {
-      "league": "Eredivisie",
-      "bottomTeam": "Zwolle",
-      "bottomRank": 14,
-      "tableSize": 18,
-      "opponent": "PSV Eindhoven",
-      "opponentRank": 1,
-      "kickoff": "2026-12-20T19:00:00.000Z",
-      "venue": "away",
-      "form": [
-        "L",
-        "D",
-        "D",
-        "W",
-        "D"
-      ],
-      "vulnerability": 69
-    },
     {
       "league": "Liga Portugal",
       "bottomTeam": "Rio Ave",
@@ -293,6 +59,24 @@
         "L"
       ],
       "vulnerability": 71
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Brighton",
+      "opponentRank": 3,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "vulnerability": 72
     }
   ]
 }
