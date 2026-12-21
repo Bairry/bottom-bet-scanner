@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:06:29.798Z",
+  "generatedAt": "2026-12-21T23:37:56.794Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,45 +25,27 @@
   "errors": [],
   "matches": [
     {
-      "league": "Liga Portugal",
-      "bottomTeam": "Rio Ave",
-      "bottomRank": 15,
-      "tableSize": 18,
-      "opponent": "Benfica",
-      "opponentRank": 2,
-      "kickoff": "2026-12-21T18:45:00.000Z",
-      "venue": "home",
+      "league": "Premier League",
+      "bottomTeam": "Sunderland",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Everton",
+      "opponentRank": 14,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "venue": "away",
       "form": [
+        "D",
+        "D",
         "W",
-        "D",
-        "D",
         "L",
         "L"
       ],
       "vulnerability": 70
     },
     {
-      "league": "LaLiga 2",
-      "bottomTeam": "Celta B",
-      "bottomRank": 19,
-      "tableSize": 22,
-      "opponent": "Eldense",
-      "opponentRank": 15,
-      "kickoff": "2026-12-21T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "D",
-        "D",
-        "L"
-      ],
-      "vulnerability": 71
-    },
-    {
       "league": "Premier League",
       "bottomTeam": "Fulham",
-      "bottomRank": 16,
+      "bottomRank": 17,
       "tableSize": 20,
       "opponent": "Brighton",
       "opponentRank": 3,
@@ -71,48 +53,30 @@
       "venue": "home",
       "form": [
         "L",
-        "D",
-        "D",
         "L",
-        "D"
+        "D",
+        "D",
+        "L"
       ],
-      "vulnerability": 72
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Sunderland",
-      "bottomRank": 17,
-      "tableSize": 20,
-      "opponent": "Everton",
-      "opponentRank": 13,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "venue": "away",
-      "form": [
-        "D",
-        "W",
-        "L",
-        "L",
-        "D"
-      ],
-      "vulnerability": 72
+      "vulnerability": 78
     },
     {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
-      "bottomRank": 20,
+      "bottomRank": 18,
       "tableSize": 20,
       "opponent": "Arsenal",
       "opponentRank": 1,
       "kickoff": "2026-12-27T19:00:00Z",
       "venue": "home",
       "form": [
+        "D",
         "W",
         "D",
         "L",
-        "L",
         "L"
       ],
-      "vulnerability": 82
+      "vulnerability": 73
     }
   ]
 }
