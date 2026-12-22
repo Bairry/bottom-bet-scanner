@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:37:56.794Z",
+  "generatedAt": "2026-12-22T12:46:01.159Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -24,6 +24,24 @@
   ],
   "errors": [],
   "matches": [
+    {
+      "league": "Liga Portugal",
+      "bottomTeam": "Estoril",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "Sp Lisbon",
+      "opponentRank": 3,
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 87
+    },
     {
       "league": "Premier League",
       "bottomTeam": "Sunderland",
