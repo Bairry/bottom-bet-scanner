@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:05:06.261Z",
+  "generatedAt": "2026-12-23T02:30:41.122Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -61,24 +61,6 @@
       "vulnerability": 78
     },
     {
-      "league": "Championship",
-      "bottomTeam": "Watford",
-      "bottomRank": 20,
-      "tableSize": 24,
-      "opponent": "Portsmouth",
-      "opponentRank": 14,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "venue": "away",
-      "form": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "D"
-      ],
-      "vulnerability": 72
-    },
-    {
       "league": "Premier League",
       "bottomTeam": "Crystal Palace",
       "bottomRank": 18,
@@ -95,24 +77,6 @@
         "L"
       ],
       "vulnerability": 73
-    },
-    {
-      "league": "Serie A",
-      "bottomTeam": "Fiorentina",
-      "bottomRank": 17,
-      "tableSize": 20,
-      "opponent": "Lazio",
-      "opponentRank": 1,
-      "kickoff": "2027-01-02T14:00:00Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "vulnerability": 79
     }
   ]
 }
