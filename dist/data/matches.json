@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:57:04.647Z",
+  "generatedAt": "2026-12-27T01:38:05.794Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -239,6 +239,42 @@
         "L"
       ],
       "vulnerability": 86
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Man United",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Sunderland",
+      "opponentRank": 16,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "vulnerability": 80
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 17,
+      "tableSize": 20,
+      "opponent": "Arsenal",
+      "opponentRank": 1,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 79
     }
   ]
 }
