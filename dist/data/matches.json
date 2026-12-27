@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:38:05.794Z",
+  "generatedAt": "2026-12-27T11:52:11.760Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -223,6 +223,60 @@
       "vulnerability": 73
     },
     {
+      "league": "National League",
+      "bottomTeam": "Gateshead",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Fylde",
+      "opponentRank": 7,
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "L"
+      ],
+      "vulnerability": 86
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Scunthorpe",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Halifax",
+      "opponentRank": 9,
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 84
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Tamworth",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Kidderminster",
+      "opponentRank": 16,
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 76
+    },
+    {
       "league": "Liga Portugal",
       "bottomTeam": "Maritimo",
       "bottomRank": 17,
@@ -239,6 +293,42 @@
         "L"
       ],
       "vulnerability": 86
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Solihull",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Forest Green",
+      "opponentRank": 13,
+      "kickoff": "2026-12-29T19:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "vulnerability": 65
+    },
+    {
+      "league": "National League",
+      "bottomTeam": "Boston Utd",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Harrogate",
+      "opponentRank": 5,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 89
     },
     {
       "league": "Premier League",
