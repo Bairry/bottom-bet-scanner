@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:28:39.815Z",
+  "generatedAt": "2026-12-28T02:12:40.892Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -167,6 +167,24 @@
         "L"
       ],
       "vulnerability": 79
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Bournemouth",
+      "opponentRank": 11,
+      "kickoff": "2026-12-30T19:30:00Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "W",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 70
     }
   ]
 }
