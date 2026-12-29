@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:07:55.639Z",
+  "generatedAt": "2026-12-29T13:38:06.218Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -25,6 +25,24 @@
   "errors": [],
   "matches": [
     {
+      "league": "Liga Portugal",
+      "bottomTeam": "Casa Pia",
+      "bottomRank": 16,
+      "tableSize": 18,
+      "opponent": "Famalicao",
+      "opponentRank": 10,
+      "kickoff": "2026-12-29T18:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "D",
+        "D"
+      ],
+      "vulnerability": 69
+    },
+    {
       "league": "National League",
       "bottomTeam": "Solihull",
       "bottomRank": 20,
@@ -43,6 +61,240 @@
       "vulnerability": 64
     },
     {
+      "league": "Championship",
+      "bottomTeam": "Bristol City",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Stoke",
+      "opponentRank": 4,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 85
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Burnley",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Lincoln",
+      "opponentRank": 19,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "D"
+      ],
+      "vulnerability": 75
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Derby",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Sheffield United",
+      "opponentRank": 9,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "vulnerability": 58
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Watford",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Wolves",
+      "opponentRank": 3,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 70
+    },
+    {
+      "league": "Championship",
+      "bottomTeam": "Preston",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "West Brom",
+      "opponentRank": 2,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 88
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "AFC Wimbledon",
+      "bottomRank": 20,
+      "tableSize": 24,
+      "opponent": "Luton",
+      "opponentRank": 4,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "vulnerability": 73
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Barnsley",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Burton",
+      "opponentRank": 15,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "D",
+        "D",
+        "D"
+      ],
+      "vulnerability": 68
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Blackpool",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Bradford",
+      "opponentRank": 6,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Bromley",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Oxford",
+      "opponentRank": 3,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "vulnerability": 85
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Rotherham",
+      "bottomRank": 24,
+      "tableSize": 24,
+      "opponent": "Accrington",
+      "opponentRank": 15,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 88
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Crawley Town",
+      "bottomRank": 23,
+      "tableSize": 24,
+      "opponent": "Colchester",
+      "opponentRank": 20,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "L"
+      ],
+      "vulnerability": 76
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Northampton",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Cheltenham",
+      "opponentRank": 14,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 80
+    },
+    {
+      "league": "League Two",
+      "bottomTeam": "Bristol Rvs",
+      "bottomRank": 22,
+      "tableSize": 24,
+      "opponent": "Port Vale",
+      "opponentRank": 7,
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "venue": "away",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "vulnerability": 90
+    },
+    {
       "league": "National League",
       "bottomTeam": "Boston Utd",
       "bottomRank": 23,
@@ -59,6 +311,24 @@
         "L"
       ],
       "vulnerability": 90
+    },
+    {
+      "league": "League One",
+      "bottomTeam": "Peterboro",
+      "bottomRank": 21,
+      "tableSize": 24,
+      "opponent": "Reading",
+      "opponentRank": 5,
+      "kickoff": "2026-12-29T20:00:00.000Z",
+      "venue": "away",
+      "form": [
+        "W",
+        "D",
+        "L",
+        "D",
+        "D"
+      ],
+      "vulnerability": 73
     },
     {
       "league": "Premier League",
@@ -95,6 +365,186 @@
         "L"
       ],
       "vulnerability": 68
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Coventry",
+      "bottomRank": 16,
+      "tableSize": 20,
+      "opponent": "Brentford",
+      "opponentRank": 7,
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 70
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Bournemouth",
+      "opponentRank": 12,
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "vulnerability": 68
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Fulham",
+      "bottomRank": 18,
+      "tableSize": 20,
+      "opponent": "Arsenal",
+      "opponentRank": 1,
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "D"
+      ],
+      "vulnerability": 81
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Man United",
+      "bottomRank": 17,
+      "tableSize": 20,
+      "opponent": "Sunderland",
+      "opponentRank": 15,
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 66
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Aberdeen",
+      "bottomRank": 9,
+      "tableSize": 12,
+      "opponent": "Motherwell",
+      "opponentRank": 7,
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "W",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 66
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Hibernian",
+      "bottomRank": 11,
+      "tableSize": 12,
+      "opponent": "St Mirren",
+      "opponentRank": 10,
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "vulnerability": 72
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "Kilmarnock",
+      "bottomRank": 12,
+      "tableSize": 12,
+      "opponent": "Falkirk",
+      "opponentRank": 5,
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "vulnerability": 75
+    },
+    {
+      "league": "Premiership écossaise",
+      "bottomTeam": "St Johnstone",
+      "bottomRank": 8,
+      "tableSize": 12,
+      "opponent": "Hearts",
+      "opponentRank": 3,
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "vulnerability": 64
+    },
+    {
+      "league": "Premier League",
+      "bottomTeam": "Ipswich",
+      "bottomRank": 20,
+      "tableSize": 20,
+      "opponent": "Chelsea",
+      "opponentRank": 8,
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "vulnerability": 87
+    },
+    {
+      "league": "Liga Portugal",
+      "bottomTeam": "Estoril",
+      "bottomRank": 18,
+      "tableSize": 18,
+      "opponent": "Alverca",
+      "opponentRank": 9,
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "venue": "home",
+      "form": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "L"
+      ],
+      "vulnerability": 79
     }
   ]
 }
