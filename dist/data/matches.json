@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:54:45.460Z",
+  "generatedAt": "2026-12-31T13:13:13.155Z",
   "source": "TheSportsDB + Football-Data.co.uk",
   "leagues": [
     "Premier League",
@@ -29,216 +29,36 @@
       "bottomTeam": "Fulham",
       "bottomRank": 18,
       "tableSize": 20,
-      "opponent": "Arsenal",
-      "opponentRank": 1,
-      "kickoff": "2026-12-30T19:30:00Z",
-      "venue": "home",
+      "opponent": "Nott'm Forest",
+      "opponentRank": 13,
+      "kickoff": "2027-01-02T15:00:00Z",
+      "venue": "away",
       "form": [
         "L",
         "L",
         "L",
-        "D",
+        "L",
         "D"
-      ],
-      "vulnerability": 81
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Crystal Palace",
-      "bottomRank": 19,
-      "tableSize": 20,
-      "opponent": "Bournemouth",
-      "opponentRank": 12,
-      "kickoff": "2026-12-30T19:30:00Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "D",
-        "W",
-        "D",
-        "L"
-      ],
-      "vulnerability": 68
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Coventry",
-      "bottomRank": 16,
-      "tableSize": 20,
-      "opponent": "Brentford",
-      "opponentRank": 7,
-      "kickoff": "2026-12-30T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "D",
-        "L",
-        "L",
-        "W"
-      ],
-      "vulnerability": 70
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Crystal Palace",
-      "bottomRank": 19,
-      "tableSize": 20,
-      "opponent": "Bournemouth",
-      "opponentRank": 12,
-      "kickoff": "2026-12-30T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "D",
-        "W",
-        "D",
-        "L"
-      ],
-      "vulnerability": 68
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Fulham",
-      "bottomRank": 18,
-      "tableSize": 20,
-      "opponent": "Arsenal",
-      "opponentRank": 1,
-      "kickoff": "2026-12-30T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "L",
-        "D",
-        "D"
-      ],
-      "vulnerability": 81
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Man United",
-      "bottomRank": 17,
-      "tableSize": 20,
-      "opponent": "Sunderland",
-      "opponentRank": 15,
-      "kickoff": "2026-12-30T19:30:00.000Z",
-      "venue": "home",
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "vulnerability": 66
-    },
-    {
-      "league": "Premiership écossaise",
-      "bottomTeam": "Aberdeen",
-      "bottomRank": 9,
-      "tableSize": 12,
-      "opponent": "Motherwell",
-      "opponentRank": 7,
-      "kickoff": "2026-12-30T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "L"
-      ],
-      "vulnerability": 66
-    },
-    {
-      "league": "Premiership écossaise",
-      "bottomTeam": "Hibernian",
-      "bottomRank": 11,
-      "tableSize": 12,
-      "opponent": "St Mirren",
-      "opponentRank": 10,
-      "kickoff": "2026-12-30T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
-      "vulnerability": 72
-    },
-    {
-      "league": "Premiership écossaise",
-      "bottomTeam": "Kilmarnock",
-      "bottomRank": 12,
-      "tableSize": 12,
-      "opponent": "Falkirk",
-      "opponentRank": 5,
-      "kickoff": "2026-12-30T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "vulnerability": 75
-    },
-    {
-      "league": "Premiership écossaise",
-      "bottomTeam": "St Johnstone",
-      "bottomRank": 8,
-      "tableSize": 12,
-      "opponent": "Hearts",
-      "opponentRank": 3,
-      "kickoff": "2026-12-30T19:45:00.000Z",
-      "venue": "home",
-      "form": [
-        "L",
-        "D",
-        "L",
-        "L",
-        "W"
-      ],
-      "vulnerability": 64
-    },
-    {
-      "league": "Premier League",
-      "bottomTeam": "Ipswich",
-      "bottomRank": 20,
-      "tableSize": 20,
-      "opponent": "Chelsea",
-      "opponentRank": 8,
-      "kickoff": "2026-12-30T20:15:00.000Z",
-      "venue": "home",
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
       ],
       "vulnerability": 87
     },
     {
-      "league": "Liga Portugal",
-      "bottomTeam": "Estoril",
-      "bottomRank": 18,
-      "tableSize": 18,
-      "opponent": "Alverca",
-      "opponentRank": 9,
-      "kickoff": "2026-12-30T20:15:00.000Z",
-      "venue": "home",
+      "league": "Premier League",
+      "bottomTeam": "Crystal Palace",
+      "bottomRank": 19,
+      "tableSize": 20,
+      "opponent": "Brentford",
+      "opponentRank": 6,
+      "kickoff": "2027-01-02T15:00:00Z",
+      "venue": "away",
       "form": [
         "L",
-        "W",
         "D",
-        "L",
-        "L"
+        "D",
+        "W",
+        "D"
       ],
-      "vulnerability": 79
+      "vulnerability": 76
     }
   ]
 }
